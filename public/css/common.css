@@ -1,0 +1,104 @@
+body {
+	background: url('/images/top-left.gif') top left no-repeat;
+	margin: 0;
+	padding: 0;
+	font-family: "Book Antiqua", "Palatino Linotype", Antiqua, serif;
+}
+
+a > img {
+	border: none;
+}
+
+a:link, a:visited {
+	color: #4b499e;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+h1,
+h2,
+h3 {
+	margin: 0;
+	padding: 0;
+	text-indent: 0;
+}
+
+h2 {
+	font-size: 1.8em;
+}
+
+#corner-holder {
+	background: url('/images/bottom-right.gif') bottom right no-repeat;
+	margin: 0;
+	min-height: 600px;
+	padding: 0;
+	width: 1000px;
+}
+
+#header {
+	background: url('/images/top-lines.gif') top center no-repeat;
+	height: 150px;
+	margin: 21px 0 0 320px;
+	padding: 0;
+	text-align: center;
+	width: 640px;
+}
+
+#header h1 {
+	font-size: 4.3em;
+	font-weight: normal;
+	margin: 0;
+	padding: 30px 0 0 0;
+	text-indent: 0;
+}
+
+#nav-left {
+	float: left;
+	margin: 0 0 0 100px;
+}
+
+#nav-left h2 {
+	font-size: 1.8em;
+	font-weight: normal;
+	margin: 0 0 0 35px;
+	padding: 5px 0 0 0;
+}
+
+#nav-left ul {
+	margin: 0.5em 0 0 0;
+	padding: 0;
+}
+
+#nav-left ul li {
+	display: block;
+	list-style-type: none;
+	margin: 0 0 0 35px;
+	padding: 0;
+}
+
+#footer {
+	margin: -50px 0 0 60px;
+	padding: 0'
+}
+
+#copyright {
+	font-size: 0.9em;
+	color: #797979;
+}
+
+#content {
+	margin: 0 0 0 350px;
+	padding: 7px 25px 225px 25px;
+}
+
+.illustration {
+	text-align: center;
+}
+
+th, td {
+	vertical-align: top;
+}
